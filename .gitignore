@@ -1,0 +1,4 @@
+expenses.db
+*.db-journal
+__pycache__/
+.venv/
